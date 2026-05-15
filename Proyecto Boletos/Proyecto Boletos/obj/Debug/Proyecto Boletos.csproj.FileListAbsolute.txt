@@ -1,0 +1,26 @@
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.exe.config
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.exe
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.pdb
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.AssemblyReference.cache
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\MainWindow.g.cs
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\App.g.cs
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_MarkupCompile.cache
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_MarkupCompile.lref
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\MainWindow.baml
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.g.resources
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto_Boletos.Properties.Resources.resources
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.GenerateResource.cache
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.CoreCompileInputs.cache
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.exe
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.pdb
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.exe.config
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_Content.g.cs
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Logo_Nodus.png
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Nodus.png
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\App.baml
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\clear-sun_icon-icons.com_54320.png
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Window1.g.cs
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Window1.baml
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.dll
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.xml
+C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto.54238A50.Up2Date
