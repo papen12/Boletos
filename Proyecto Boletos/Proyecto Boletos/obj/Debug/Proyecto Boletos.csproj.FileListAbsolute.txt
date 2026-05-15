@@ -24,3 +24,38 @@ C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Wi
 C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.dll
 C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.xml
 C:\Users\PC-Solution\source\repos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto.54238A50.Up2Date
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\clear-sun_icon-icons.com_54320.png
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Logo_Nodus.png
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Nodus.png
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.exe.config
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.exe
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Proyecto Boletos.pdb
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.dll
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\bin\Debug\Microsoft.VisualStudio.LiveShare.xml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.AssemblyReference.cache
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\MainWindow.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Window1.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\App.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_Content.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_MarkupCompile.cache
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos_MarkupCompile.lref
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\App.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\MainWindow.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Window1.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.g.resources
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto_Boletos.Properties.Resources.resources
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.GenerateResource.cache
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.CoreCompileInputs.cache
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.csproj.CopyComplete
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.exe
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\Proyecto Boletos.pdb
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\CatalogoView.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\CatalogoView.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\EventosView.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\HistorialView.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\InicioView.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\MisTicketsView.baml
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\EventosView.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\HistorialView.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\InicioView.g.cs
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\vistas\MisTicketsView.g.cs

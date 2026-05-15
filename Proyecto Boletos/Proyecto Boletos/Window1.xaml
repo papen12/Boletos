@@ -7,24 +7,25 @@
         mc:Ignorable="d"
         Title="Panel" Height="500" Width="900" MinHeight="500" MinWidth="900"
         WindowStartupLocation="CenterScreen" Background="{DynamicResource Color2}"
-        Icon="/Logo_Nodus.png" WindowState="Maximized"
->
+        Icon="/Logo_Nodus.png" WindowState="Maximized">
+
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="*"/>
             <ColumnDefinition Width="4*"/>
         </Grid.ColumnDefinitions>
+
         <Grid.RowDefinitions>
             <RowDefinition Height="12*"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-        
-        <!--izquierda(desde tu vsita)-->
-        <Border Background="{DynamicResource Color1}" 
-                BorderBrush="{DynamicResource Color3}" 
-                Margin="10" 
-                BorderThickness="1" 
+
+        <Border Background="{DynamicResource Color1}"
+                BorderBrush="{DynamicResource Color3}"
+                Margin="10"
+                BorderThickness="1"
                 CornerRadius="10">
+
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
@@ -32,59 +33,92 @@
                     <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
 
-                <StackPanel Orientation="Horizontal" Margin="15">
+                <StackPanel Orientation="Horizontal"
+                            Margin="15">
+
                     <Button Background="{DynamicResource Color1}"
                             BorderBrush="{DynamicResource Color1}"
-                            Height="35" IsCancel="True"
-                            Name="btnVolver" Click="btnVolver_Click">
+                            Height="35"
+                            IsCancel="True"
+                            Name="btnVolver"
+                            Click="btnVolver_Click">
                         <Image Source="/back_arrow.png"/>
                     </Button>
+
                     <TextBlock Text="Panel"
-                                Foreground="White"
-                                FontSize="18"
-                                FontWeight="Bold"
-                                VerticalAlignment="Center"
-                                Margin="10,0,0,0"/>
+                               Foreground="White"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               VerticalAlignment="Center"
+                               Margin="10,0,0,0"/>
+
                     <Button x:Name="btnCambio"
-                        Height="35"
-                        Background="{DynamicResource Color1}"
-                        BorderBrush="{DynamicResource Color1}"
-                        Click="btnCambio_Click">
-                        <Image Source="{DynamicResource imgActual}" Width="20"/>
+                            Height="35"
+                            Background="{DynamicResource Color1}"
+                            BorderBrush="{DynamicResource Color1}"
+                            Click="btnCambio_Click">
+                        <Image Source="{DynamicResource imgActual}"
+                               Width="20"/>
                     </Button>
                 </StackPanel>
 
-                <ScrollViewer Grid.Row="1" Margin="10,20,10,0" VerticalScrollBarVisibility="Hidden">
+                <ScrollViewer Grid.Row="1"
+                              Margin="10,20,10,0"
+                              VerticalScrollBarVisibility="Hidden">
+
                     <StackPanel>
-                        <Button Content="Inicio" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
-                        <Button Content="Catálogo" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
-                        <Button Content="Eventos" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
-                        <Button Content="Mis Tickets" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
-                        <Button Content="Historial" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
-                        <Button Content="Configuración" Style="{DynamicResource SidebarButtonStyle}" Margin="0,5"/>
+                        <Button Content="Inicio"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click"/>
+
+                        <Button Content="Catálogo"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click_1"/>
+
+                        <Button Content="Eventos"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click_2"/>
+
+                        <Button Content="Mis Tickets"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click_3"/>
+
+                        <Button Content="Historial"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click_4"/>
+
+                        <Button Content="Configuración"
+                                Style="{DynamicResource SidebarButtonStyle}"
+                                Margin="0,5"
+                                Click="Button_Click_5"/>
                     </StackPanel>
                 </ScrollViewer>
             </Grid>
         </Border>
-        
-        <!--derecha(desde de tu vista)-->
+
         <Border Background="{DynamicResource Color3}"
-                BorderBrush="{DynamicResource Color1}" 
-                BorderThickness="1" 
-                Margin="10" 
+                BorderBrush="{DynamicResource Color1}"
+                BorderThickness="1"
+                Margin="10"
                 CornerRadius="10"
                 Grid.Column="1">
-            
+
+            <ContentControl x:Name="MainContent"/>
         </Border>
 
-        <!--Parte inferior-->
         <Border Background="{DynamicResource Color1}"
-                BorderBrush="{DynamicResource Color3}" 
-                BorderThickness="1" 
-                Margin="10 0 10 10" 
+                BorderBrush="{DynamicResource Color3}"
+                BorderThickness="1"
+                Margin="10 0 10 10"
                 CornerRadius="10"
                 Grid.ColumnSpan="2"
                 Grid.Row="1">
+
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="auto"/>
@@ -93,19 +127,24 @@
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="auto"/>
                 </Grid.ColumnDefinitions>
+
                 <TextBlock Text="Usuario:"
                            Style="{StaticResource InfoUsuario}"
                            Grid.Column="0"/>
+
                 <TextBlock Name="tbUsuario"
                            Style="{StaticResource InfoUsuario}"
                            Grid.Column="1"/>
+
                 <TextBlock Text="Rol:"
                            Style="{StaticResource InfoUsuario}"
                            Grid.Column="2"/>
+
                 <TextBlock Name="tbRol"
                            Style="{StaticResource InfoUsuario}"
                            Grid.Column="3"/>
-                <TextBlock Name="tbFechaHora" 
+
+                <TextBlock Name="tbFechaHora"
                            Style="{StaticResource InfoUsuario}"
                            HorizontalAlignment="Center"
                            Grid.Column="4"/>

@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Escritorio\Proyecto Boletos\Proyecto Boletos\obj\Debug\
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\obj\Debug\
 Proyecto_Boletos
 none
 false
 DEBUG;TRACE
-C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Escritorio\Proyecto Boletos\Proyecto Boletos\App.xaml
-22080152624
+C:\Users\HP OMEN\Documents\9.Ventas\ventas7mo\Boletos\Proyecto Boletos\Proyecto Boletos\App.xaml
+7-2102894935
 3-309735950
-101652402688
-15689860882
-MainWindow.xaml;Window1.xaml;
+14-126532674
+15-489390593
+MainWindow.xaml;vistas\CatalogoView.xaml;vistas\EventosView.xaml;vistas\HistorialView.xaml;vistas\InicioView.xaml;vistas\MisTicketsView.xaml;Window1.xaml;
 
-True
+False
 

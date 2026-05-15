@@ -15,15 +15,13 @@ using System.Windows.Threading;
 
 namespace Proyecto_Boletos
 {
-    /// <summary>
-    /// Lógica de interacción para Window1.xaml
-    /// </summary>
     public partial class Window1 : Window
     {
         public Window1()
         {
             InitializeComponent();
             Timer();
+            MainContent.Content = new Proyecto_Boletos.vistas.InicioView();
         }
 
         private void btnVolver_Click(object sender, RoutedEventArgs e)
@@ -42,10 +40,40 @@ namespace Proyecto_Boletos
         {
             DispatcherTimer timer = new DispatcherTimer();
             timer.Interval = TimeSpan.FromSeconds(1);
-            timer.Tick += (s, e) => {
+            timer.Tick += (s, e) =>
+            {
                 tbFechaHora.Text = DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss");
             };
             timer.Start();
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            MainContent.Content = new Proyecto_Boletos.vistas.InicioView();
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            MainContent.Content = new Proyecto_Boletos.vistas.CatalogoView();
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            MainContent.Content = new Proyecto_Boletos.vistas.EventosView();
+        }
+
+        private void Button_Click_3(object sender, RoutedEventArgs e)
+        {
+            MainContent.Content = new Proyecto_Boletos.vistas.MisTicketsView();
+        }
+
+        private void Button_Click_4(object sender, RoutedEventArgs e)
+        {
+            MainContent.Content = new Proyecto_Boletos.vistas.HistorialView();
+        }
+
+        private void Button_Click_5(object sender, RoutedEventArgs e)
+        {
         }
     }
 }
